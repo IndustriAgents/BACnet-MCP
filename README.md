@@ -1,10 +1,3 @@
-> **0.3.0 package and tool migration:** Install `industriagents-bacnet-mcp`
-> from npm (requires uv) or PyPI; the command remains `bacnet-mcp`.
-> The advertised catalog now contains **6 tools**. Older tool names in
-> the examples below remain compatibility calls. See the
-> [architecture and canonical tool guide](docs/architecture.md)
-> and [release guide](docs/release.md).
-
 # BACnet MCP Server
 
 Model Context Protocol (MCP) tooling for BACnet/IP building automation systems:
@@ -97,6 +90,13 @@ Known limitations:
   when it is on, the model can write any writable property.
 
 ## Install
+
+> **0.3.0 package and tool migration:** Install `industriagents-bacnet-mcp`
+> from npm (requires uv) or PyPI; the command remains `bacnet-mcp`.
+> The advertised catalog now contains **6 tools**. Older tool names in
+> the examples below remain compatibility calls. See the
+> [architecture and canonical tool guide](docs/architecture.md)
+> and [release guide](docs/release.md).
 
 You need Python 3.11+ and [`uv`](https://docs.astral.sh/uv/).
 
