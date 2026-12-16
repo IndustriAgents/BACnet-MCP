@@ -1,5 +1,7 @@
 # BACnet MCP Server
 
+[Quick start](#quick-start) · [Install](#install) · [Protocol directory](https://github.com/IndustriAgents/IndustriConnect#projects-overview) · [Security](SECURITY.md)
+
 Model Context Protocol (MCP) tooling for BACnet/IP building automation systems:
 a Python MCP server (`bacnet-python`) that lets AI agents and other
 MCP-compatible clients discover BACnet devices and read and write object
@@ -306,3 +308,7 @@ implemented tool coverage, policy changes, test requirements and remaining limit
 The local status tool exposes `capabilities`; backend support does not establish device permission or reachability.
 
 ReadProperty ACKs now require matching object/property/index references, and malformed wildcard device identity cannot authorize writes. Details and the remaining roadmap are in [protocol research](docs/protocol-research.md).
+
+## Community resources
+
+[Project standards](https://github.com/IndustriAgents/.github/blob/main/PROJECT_STANDARDS.md) · [Get help](https://github.com/IndustriAgents/.github/blob/main/SUPPORT.md) · [Research and roadmap](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md)
