@@ -696,7 +696,7 @@ def test_server_info_reports_this_packages_version():
 
     result = asyncio.run(main())
     assert result.serverInfo.name == "BACnet MCP Server"
-    assert result.serverInfo.version == version("industriagents-bacnet-mcp")
+    assert result.serverInfo.version == version("bacnet-mcp-server")
     assert result.serverInfo.version != version("mcp")
 
 

@@ -1,5 +1,5 @@
 [project]
-name = "industriagents-bacnet-mcp"
+name = "bacnet-mcp-server"
 version = "0.3.0"
 description = "Model Context Protocol server for BACnet/IP building automation."
 readme = "README.md"
@@ -22,8 +22,14 @@ dependencies = [
     "python-dotenv>=1.1.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/IndustriAgents/BACnet-MCP"
+Repository = "https://github.com/IndustriAgents/BACnet-MCP"
+Issues = "https://github.com/IndustriAgents/BACnet-MCP/issues"
+
 [project.scripts]
 bacnet-mcp = "bacnet_mcp.cli:main"
+bacnet-mcp-server = "bacnet_mcp.cli:main"
 
 [dependency-groups]
 dev = [

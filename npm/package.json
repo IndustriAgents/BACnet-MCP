@@ -1,11 +1,12 @@
 {
-  "name": "industriagents-bacnet-mcp",
+  "name": "bacnet-mcp-server",
   "version": "0.3.0",
   "description": "Independent BACnet MCP server; versioned Python wheel launcher (requires uv).",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "bacnet-mcp": "bin/cli.mjs"
+    "bacnet-mcp": "bin/cli.mjs",
+    "bacnet-mcp-server": "bin/cli.mjs"
   },
   "files": [
     "bin/",
