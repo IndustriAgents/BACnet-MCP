@@ -1,5 +1,6 @@
-> **0.3.0 package and tool migration:** Install `industriagents-bacnet-mcp`
-> from npm (requires uv) or PyPI; the command remains `bacnet-mcp`.
+> **0.3.0 package and tool migration:** Install `bacnet-mcp-server`
+> from npm (requires uv) or PyPI (0.3.0 was published as
+> `industriagents-bacnet-mcp`); the command remains `bacnet-mcp`.
 > The advertised catalog now contains **5 tools**. Older tool names in
 > the examples below remain compatibility calls. See the
 > [architecture and canonical tool guide](../docs/architecture.md)

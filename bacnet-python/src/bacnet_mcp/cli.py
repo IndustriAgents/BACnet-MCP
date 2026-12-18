@@ -123,7 +123,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "environment still wins",
     )
     parser.add_argument(
-        "--version", action="version", version=f"%(prog)s {version('industriagents-bacnet-mcp')}"
+        "--version", action="version", version=f"%(prog)s {version('bacnet-mcp-server')}"
     )
     return parser.parse_args(argv)
 

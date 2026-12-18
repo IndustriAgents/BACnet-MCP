@@ -125,13 +125,14 @@ BACnet/IP discovery, property reads and writes use bacpypes3. Broadcast discover
 ## Packages
 
 ```sh
-uvx --from industriagents-bacnet-mcp==0.3.0 bacnet-mcp
-npx -y industriagents-bacnet-mcp@0.3.0
+uvx bacnet-mcp-server
+npx -y bacnet-mcp-server
 ```
 
-The distribution is deliberately prefixed: several generic protocol names on
-PyPI belong to other projects. Python import names and command names remain
-`bacnet_mcp` and `bacnet-mcp`. npm requires Node 20+ and uv; uv provisions a
+The distribution is `bacnet-mcp-server`, named like OPC UA's `opcua-mcp-server`.
+0.3.0 and earlier were published as `industriagents-bacnet-mcp`.
+The Python import name remains `bacnet_mcp`, and both `bacnet-mcp` and `bacnet-mcp-server`
+start the server. npm requires Node 20+ and uv; uv provisions a
 compatible Python on first run. npm bundles a version-checked wheel and passes
 stdio, signals, environment and CLI arguments through to it. Network access is
 needed on first use to resolve Python dependencies. Native drivers/permissions
